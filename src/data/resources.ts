@@ -1861,6 +1861,21 @@ export const resources: Resource[] = [
     addedAt: "2026-08-28",
   },
   {
+    slug: "wensity-ui",
+    name: "Wensity UI",
+    tagline: "Animated React components and page blocks you copy into your project",
+    description:
+      "A React and Tailwind CSS library of animated components, UI primitives and page blocks. The free set is MIT licensed and installs through the shadcn CLI; blocks and the rest of the components are part of a paid Pro plan.",
+    url: "https://ui.wensity.com/",
+    category: "component-libraries",
+    tags: ["animated", "shadcn-compatible", "copy-paste"],
+    stack: ["React", "Tailwind", "Motion"],
+    pricing: "freemium",
+    type: "library",
+    featured: false,
+    addedAt: "2026-12-24",
+  },
+  {
     slug: "rareui",
     name: "Rare UI",
     tagline: "Uncommon interface patterns",
